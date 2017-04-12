@@ -1,12 +1,12 @@
 # Welcome to the Run-n-Survive wiki!
 
-# Purpose of Project.
+### Purpose of Project.
 The reason for the project is to test out weapons, how they player uses them and how they kill enemies,  what methods for collecting weapon updates and ammunition.
 
-# Shooting Enemies.
+### Shooting Enemies.
 Project setup to test out shooting code, with a player and spawning enemies.  
 
-# Instantiating tile based terrain.
+### Instantiating tile based terrain.
 Attempt to create a random tile based terrain to have variation for each level.  Changing size or shape for new levels.
 
-# Weapon collection and ammo supplies.
+### Weapon collection and ammo supplies.
