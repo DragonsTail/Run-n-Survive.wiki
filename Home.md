@@ -19,3 +19,8 @@ Use particles instead of animated sprite sheets.
 
 * What are the benefits?
 * Sprites attached to particles, types and animations.
+
+### Level Design.
+
+* Procedural level layout for all prefabs agents.
+* Hand placed content with minimal random spawning.
