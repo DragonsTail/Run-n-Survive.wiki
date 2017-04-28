@@ -11,6 +11,11 @@ Attempt to create a random tile based terrain to have variation for each level. 
 
 ### Weapon collection and ammo supplies.
 
+* Should weapons spawn over a period of time?
+* Balancing the amount of ammunition for the player for each level.
 
 ### Playing with particles.
-Use particles instead of animated sprite sheets.  What are the benefits?
+Use particles instead of animated sprite sheets.  
+
+* What are the benefits?
+* Sprites attached to particles, types and animations.
