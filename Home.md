@@ -10,3 +10,7 @@ Project setup to test out shooting code, with a player and spawning enemies.
 Attempt to create a random tile based terrain to have variation for each level.  Changing size or shape for new levels.
 
 ### Weapon collection and ammo supplies.
+
+
+### Playing with particles.
+Use particles instead of animated sprite sheets.  What are the benefits?
